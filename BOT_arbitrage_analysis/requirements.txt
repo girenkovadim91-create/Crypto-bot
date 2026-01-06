@@ -1,0 +1,11 @@
+aiogram
+python-dotenv
+pydantic
+httpx
+websockets
+ccxt
+pandas
+numpy
+openai
+aiohttp
+feedparser
